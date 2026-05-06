@@ -51,7 +51,7 @@ model = train_model()
 #การออกแบบส่วนแสดงผล (User Interface) ที่จะใช้บน Streamlit
 st.set_page_config(page_title='Customer Churn Prediction', layout='wide',page_icon="bar_chart:")
 
-st.title(":bar_chart:Customer Churn Prediction")
+st.title("Customer Churn Prediction")
 st.markdown("แอปพลิเคชั่นสำหรับทีมการตลาดเพื่อ **ประเมินความเสี่ยง** และ **จัดแคมเปญรักษาลูกค้า**เชิงรุก")
 st.divider()
 
