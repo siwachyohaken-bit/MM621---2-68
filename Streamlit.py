@@ -62,12 +62,6 @@ age = st.sidebar.slider("อายุ (ปี)", 18, 70, 30)
 tenure_months = st.sidebar.slider("ระยะเวลาที่ใช้บริการ (เดือน)", 1, 72, 6)
 charge = st.sidebar.number_input("ค่าใช้จ่ายต่อเดือน (บาท)", 500, 3000, 1500)
 tickets = st.sidebar.selectbox("จำนวนครั้งที่ติดต่อฝ่าย Support (Support Tiket)",[0,1,2,3,4,5])
-price = st.number_input(
-    label="กรุณาระบุราคา (บาท)",
-    min_value=0, 
-    value=100,    # ค่าเริ่มต้นที่แสดง
-    step=10       # ปรับให้ขยับครั้งละ 10 บาท
-#ทำนายผล
 
 EXPECTED_FEATURES = ['CustomerID', 'Age', 'Tenure_Months', 'Monthly_Charge', 'Support_Tickets']
 
